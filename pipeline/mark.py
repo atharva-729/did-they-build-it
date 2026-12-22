@@ -1,6 +1,7 @@
 """Mark the finder's picks against the locked answers.  python -m pipeline.mark
 
-A hit is inside the true site's box, or within 500 m of the true point. "Can't tell" is never a hit and never a
+A hit is inside the true site's box, or within 500 m of the true point (further only
+when a document gives a bigger site area and no outline). "Can't tell" is never a hit and never a
 confident wrong answer. The finder must not read truth.json; this script is the only thing that does.
 """
 import json
@@ -26,7 +27,7 @@ def mark(pick, truth):
         return "can't tell", None
     far = km(truth["lat"], truth["lon"], pick["lat"], pick["lon"])
     s, n, w, e = truth.get("site_box") or (1, 0, 1, 0)
-    hit = far <= .5 or (s <= pick["lat"] <= n and w <= pick["lon"] <= e)
+    hit = far <= truth.get("radius_km", .5) or (s <= pick["lat"] <= n and w <= pick["lon"] <= e)
     return ("hit" if hit else "wrong, sure" if pick.get("confidence") == "high" else "wrong, unsure"), round(far, 1)
 
 
