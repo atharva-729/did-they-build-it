@@ -12,7 +12,8 @@ The AI got only company and town, guessed a starting point from memory, then com
 Weak points: famous projects, the same AI picked and marked, and no news reading.
 
 ## Things that will trip you up
-- **The photos on the page are non-commercial** (EOxCloudless, CC BY-NC-SA 4.0). Keep the credit. Phase 1 replaces them.
+- **The page photos are now Sentinel-2 originals**, free to use with the Copernicus credit. Only `data/pilot-test/ai-finds-the-factory.png` still uses the older non-commercial photos (EOxCloudless, CC BY-NC-SA 4.0).
+- **The photo catalogue has traps.** Some entries point to a paid bucket and never load. From 2022 its "offset applied" flag is often wrong, so `photos.py` checks the pixels. A failed download must never be reported as "no clear day".
 - **A place-name lookup can be badly wrong.** "Jagiroad" returned a hardware store in Guwahati. "Taylor, Texas" returned Taylor County, far from the city of Taylor.
 - **Nominatim blocked us** after about 16 quick requests. One request a second at most, a real User-Agent, and cache everything.
 - **Crops change colour too.** Ploughed fields look like cleared land. Look for bright, straight-edged shapes that stay for more than one year.

@@ -3,3 +3,4 @@ truststore
 rasterio
 numpy
 pillow
+scipy

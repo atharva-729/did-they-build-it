@@ -23,9 +23,13 @@ def env(name, default=""):
     return default
 
 
+def digest(key):
+    return hashlib.sha256(json.dumps(key, sort_keys=True).encode()).hexdigest()[:32]
+
+
 def cached(kind, key, make):
     """Return the saved JSON for `key`, or run make() and save it. Failures raise, so they are never saved."""
-    f = CACHE / kind / (hashlib.sha256(json.dumps(key, sort_keys=True).encode()).hexdigest()[:32] + ".json")
+    f = CACHE / kind / (digest(key) + ".json")
     if f.exists():
         return json.loads(f.read_text(encoding="utf-8"))
     out = make()
