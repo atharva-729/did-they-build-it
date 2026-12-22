@@ -1,0 +1,439 @@
+{
+ "virudhunagar": {
+  "lat": 9.5844,
+  "lon": 77.9125,
+  "confidence": "low",
+  "patch": null,
+  "view": "cache/views/virudhunagar_news",
+  "place_words": [
+   "E. Kumaralingapuram",
+   "Virudhunagar district"
+  ],
+  "why": "News places the 1,052-acre park at E. Kumaralingapuram village, and this is the village position. No new development of that size is visible around it, so the exact parcel cannot be picked out.",
+  "ruled_out": "Patch 2 is a single small building, patches 3 and 4 show field or quarry-area changes, and patch 1 is a water body.",
+  "sources": [
+   "https://community.verified.realestate/article/pm-mitra-park-in-virudhunagar-1052-acres-for-textile-units/",
+   "https://sipcotweb.tn.gov.in/pm-mitra/public/"
+  ],
+  "knew_it_already": false,
+  "promised_date": null,
+  "land_size": "1,052 acres"
+ },
+ "kadapa": {
+  "lat": 14.7762313,
+  "lon": 78.42438,
+  "confidence": "low",
+  "patch": null,
+  "view": "cache/views/kadapa_news2",
+  "place_words": [
+   "Sunnapurallapalle",
+   "Peddandluru",
+   "Jammalamadugu Mandal",
+   "Kadapa district"
+  ],
+  "why": "Announcement and news both name Sunnapurallapalle, so this is the village position, not an identified plot. Construction was only relaunched in July 2026 and the photos show no clear new works; the detected patches are water or mining.",
+  "ruled_out": "All numbered patches (ponds, tailings, existing built areas) and the pads southwest of the village, which were already there in 2018.",
+  "sources": [
+   "https://www.angelone.in/news/economy/andhra-pradesh-launches-construction-of-jsw-rayalaseema-steel-plant-in-kadapa-with-36-350-crore-outlay",
+   "https://theprint.in/india/andhra-cm-lays-foundation-stone-of-jsw-steel-plant-in-ysr-kadapa-district/1374488"
+  ],
+  "knew_it_already": false,
+  "promised_date": "three years from December 2019; later JSW reports say 2028-2029",
+  "land_size": "1,100 acres (news; other reports differ)"
+ },
+ "kalaburagi": {
+  "lat": 17.0909,
+  "lon": 76.9975,
+  "confidence": "low",
+  "patch": null,
+  "view": "cache/views/kalaburagi_news",
+  "place_words": [
+   "Ravur village",
+   "Chittapur taluk",
+   "Kalaburagi"
+  ],
+  "why": "A news search summary places the site at Ravur village, Chittapur taluk, on 150 ha, and this position is the Ravur lookup, not an identified plot. No new plant or cleared land appears around it between 2021 and 2026.",
+  "ruled_out": "The large cement works and quarry ponds south-west were already there in 2021, and the new pond in patch 2 is far too small and unlike a clinker plant.",
+  "sources": [
+   "https://indiancementreview.com/2022/03/01/nuvoco-vistas-to-invest-rs-1500-cr-in-2-18-mtpa-clinker-plant",
+   "https://www.cemnet.com/News/story/168299/nuvoco-on-a-solid-growth-path.html"
+  ],
+  "knew_it_already": false,
+  "promised_date": "ground-breaking set in FY23",
+  "land_size": "150 ha"
+ },
+ "una": {
+  "lat": 31.3495,
+  "lon": 76.1772,
+  "confidence": "medium",
+  "patch": null,
+  "view": "cache/views/una_news2",
+  "place_words": [
+   "Polian (Polian Beet)",
+   "Haroli",
+   "Una",
+   "Himachal Pradesh"
+  ],
+  "why": "News places the park at Polian near the Punjab border, with 100 crore rupees of grading and levelling under way in an 800-acre phase 1. The largest new levelled block, about 1 by 0.75 km cut into forest 1.5 km south-west of Polian, fits that; its position is read off the view because it was not a numbered patch.",
+  "ruled_out": "Numbered patches 1, 2, 3 and 5 look like quarries or mining cuts and patch 4 is a smaller riverbed clearing, though it may also be park works.",
+  "sources": [
+   "https://www.tribuneindia.com/news/himachal/deputy-cm-lays-stone-of-water-supply-projects-for-haroli-bulk-drug-park-564278",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=2294206",
+   "https://www.tribuneindia.com/news/himachal/centre-gives-in-principle-approval-for-bulk-drug-park-in-himachals-una-427208"
+  ],
+  "knew_it_already": false,
+  "promised_date": null,
+  "land_size": "about 1,405 acres (568.75 ha); phase 1 800 acres"
+ },
+ "essar": {
+  "lat": null,
+  "lon": null,
+  "confidence": "none",
+  "patch": null,
+  "view": "cache/views/essar_news",
+  "place_words": [
+   "Paradip",
+   "Jagatsinghpur district",
+   "Bauriapalada"
+  ],
+  "why": "News puts the pellet plant at Paradip, but the named hearing locality could not be found by place lookup and no new pellet plant is visible around the port. The position cannot be told.",
+  "ruled_out": "The new patches are port works, a tank farm and waste ponds or existing industrial units, none of which looks like a new pellet plant.",
+  "sources": [
+   "https://www.steelorbis.com/steel-news/latest-news/indias-essar-group-to-invest-148-billion-to-build-14-million-mt-per-year-pellet-plant-in-odisha-1270181.htm",
+   "https://www.dailypioneer.com/2022/state-editions/essar-project-faces-stiff-protests.html",
+   "https://www.newslaundry.com/2025/12/05/river-will-suffer-inside-keonjhars-farm-resistance-against-essars-iron-ore-project"
+  ],
+  "knew_it_already": false,
+  "promised_date": null,
+  "land_size": null
+ },
+ "pcbl": {
+  "lat": 13.3628,
+  "lon": 79.979,
+  "confidence": "medium",
+  "patch": 2,
+  "view": "cache/views/pcbl_news",
+  "place_words": [
+   "Thervoy Kandigai",
+   "SIPCOT Industrial Park",
+   "Gummidipoondi",
+   "Tiruvallur"
+  ],
+  "why": "A 2012 press release places the plant on 60 acres in the Thervoy Kandigai SIPCOT park. Within that park a plant with black-stained structures, absent in 2020, stands in the west block; the position is that block's centre estimated from the close-up.",
+  "ruled_out": "The reservoir patch and the white-roofed factories in the park, including the southeast block (patch 4).",
+  "sources": [
+   "https://www.prlog.org/11875060-tamil-nadu-signs-mou-with-phillips-carbon-black-to-set-up-factory-near-chennai.html",
+   "https://www.process-worldwide.com/new-carbon-black-plant-at-sipcot-industrial-park-india-a-333283/",
+   "https://www.indianchemicalnews.com/chemical/pcbl-commences-commercial-production-of-carbon-black-17134"
+  ],
+  "knew_it_already": false,
+  "promised_date": "none in announcement; first phase started April 2023",
+  "land_size": "60 acres"
+ },
+ "puri": {
+  "lat": null,
+  "lon": null,
+  "confidence": "none",
+  "patch": null,
+  "view": "cache/views/puri_news",
+  "place_words": [
+   "Sipasarubali",
+   "Sandhapur",
+   "Puri-Brahmagiri road",
+   "Brahmagiri tahasil"
+  ],
+  "why": "News names Sipasarubali and Sandhapur villages, but neither could be found by place lookup, and the airport was still at land acquisition in the latest reports. The photos west of Puri show no runway or airport clearing.",
+  "ruled_out": "Patches 1 and 2 are small building sites on the north edge of Puri town, not an airport of about 1,164 acres.",
+  "sources": [
+   "https://odishatv.in/news/odisha/puri-airport-221-acres-of-land-to-be-acquired-compensation-measures-ready-257814",
+   "https://theprint.in/economy/puri-airport-construction-likely-to-begin-soon-land-acquisition-in-next-6-months-govt-official/1914632"
+  ],
+  "knew_it_already": false,
+  "promised_date": null,
+  "land_size": "about 1,164 acres (221 acres private)"
+ },
+ "exide": {
+  "lat": 13.22513,
+  "lon": 77.7705,
+  "confidence": "medium",
+  "patch": 1,
+  "view": "cache/views/exide_news",
+  "place_words": [
+   "Hitech Defence and Aerospace Park Phase 2",
+   "Devanahalli",
+   "Bengaluru"
+  ],
+  "why": "News puts 80 acres in this park, and patch 1 is its new built-up area. Within it I took the western block of long halls between the park roads, measured at about 460 by 660 m (about 75 acres), which fits 80 acres.",
+  "ruled_out": "The big white hall to the north-east sits on a visibly smaller plot, and patches 2 to 5 are a lake, unrelated sheds and bare ground outside the park core.",
+  "sources": [
+   "https://mercomindia.com/exide-to-procure-80-acres-of-land-in-bengaluru-to-set-up-lithium-ion-gigafactory",
+   "https://mercomindia.com/exide-commissions-phase-i-of-6-gwh-lithium-ion-cell-plant",
+   "https://www.indianchemicalnews.com/battery/lite/exide-energy-starts-first-lithium-ion-cell-manufacturing-facility-14924"
+  ],
+  "knew_it_already": false,
+  "promised_date": "end of 2024 at first, later FY26 end (Phase I commissioned September 2026)",
+  "land_size": "80 acres"
+ },
+ "firstsolar": {
+  "lat": 12.9545,
+  "lon": 79.97155,
+  "confidence": "high",
+  "patch": 2,
+  "view": "cache/views/firstsolar_news",
+  "place_words": [
+   "Pillaipakkam",
+   "Kancheepuram district"
+  ],
+  "why": "News places the factory at Pillaipakkam. Patch 2, 1.6 km from the village, shows a very large new factory building on land that was empty scrub in 2020.",
+  "ruled_out": "Patch 3 is a new road, patch 5 is a lake, and patches 1 and 4 are in a separate, already built estate to the north-east.",
+  "sources": [
+   "https://projectstoday.com/News/Around-25-percent-work-completed-on-solar-modules-unit-in-Pillaipakkam",
+   "https://www.pv-magazine.com/2024/01/12/first-solar-opens-3-3-gw-solar-panel-factory-in-india"
+  ],
+  "knew_it_already": false,
+  "promised_date": "second half of 2023",
+  "land_size": null
+ },
+ "bluestar": {
+  "lat": null,
+  "lon": null,
+  "confidence": "none",
+  "patch": null,
+  "view": "cache/views/bluestar_news",
+  "place_words": [
+   "Sri City",
+   "Domestic Tariff Zone"
+  ],
+  "why": "News only says the plant is in the Domestic Tariff Zone of Sri City, a park several km across. Many new factory buildings appeared since 2020 and nothing tells them apart at this resolution.",
+  "ruled_out": "No patch could be ruled in or out with confidence.",
+  "sources": [
+   "https://sricity.in/en/?p=4695",
+   "https://www.constructionworld.in/amp/building-construction-products/blue-star-kicks-off-work-on-rs-540-cr-ac-plant-construction-in-ap/30174"
+  ],
+  "knew_it_already": false,
+  "promised_date": "commissioning by October 2022; production began January 2023",
+  "land_size": "about 20 acres (later 26.5 acres)"
+ },
+ "lego": {
+  "lat": 11.1293,
+  "lon": 106.7825,
+  "confidence": "high",
+  "patch": 1,
+  "view": "cache/views/lego_news2",
+  "place_words": [
+   "VSIP III industrial park",
+   "Tan Uyen",
+   "Binh Duong",
+   "Hoi Nghia"
+  ],
+  "why": "News puts a 44 ha factory in VSIP III, which is the new road grid in patch 1. Its north-west corner holds the only large finished factory complex, about 700 by 620 m, matching 44 ha; the position is that complex, measured from the 5 km view.",
+  "ruled_out": "The long rows of sheds on the park's west side and the small isolated buildings elsewhere in the grid do not match a 44 ha, five-building plant.",
+  "sources": [
+   "https://lego.com/aboutus/news/2021/december/new-factory-in-vietnam",
+   "https://www.lego.com/aboutus/news/2025/april/the-lego-group-opens-new-state-of-the-art-factory-in-Vietnam",
+   "https://news.tuoitre.vn/vietnam-singapore-industrial-park3-construction-underway-10371705.htm"
+  ],
+  "knew_it_already": true,
+  "promised_date": "production in 2024",
+  "land_size": "44 ha"
+ },
+ "toyotire": {
+  "lat": 45.08955,
+  "lon": 20.08119,
+  "confidence": "high",
+  "patch": 1,
+  "view": "cache/views/toyotire_news",
+  "place_words": [
+   "Indjija",
+   "north-eastern industrial zone (Location 15)"
+  ],
+  "why": "News puts a 63-64 ha plot in Indjija's north-eastern industrial zone. Patch 1 is a large new factory with a very long hall, yard and test-track-like loop on 2018 farmland north of the town.",
+  "ruled_out": "Patches 2 and 4 are small buildings along the eastern road and 3 and 5 are a pit and existing sheds, all far too small.",
+  "sources": [
+   "https://bbj.hu/region/toyo-to-invest-eur-364-mln-in-serbian-factory-by-end-2023_189218",
+   "https://biznis.rs/vesti/srbija/toyo-tire-otvorio-fabriku-u-indjiji/",
+   "https://seenews.com/news/toyo-to-build-its-serbian-factory-in-indjijas-northeastern-industrial-park-mayor-663722"
+  ],
+  "knew_it_already": false,
+  "promised_date": "end of 2023 (opened December 2022)",
+  "land_size": "about 63-64 ha"
+ },
+ "arauco": {
+  "lat": -19.95915,
+  "lon": -52.17213,
+  "confidence": "high",
+  "patch": 1,
+  "view": "cache/views/arauco_news2",
+  "place_words": [
+   "Inocência",
+   "MS-377",
+   "left bank of the Sucuriú River"
+  ],
+  "why": "News places the mill beside highway MS-377 on the left bank of the Sucuriú River, outside Inocência town. Patch 1 is a 2.5 by 2.9 km industrial complex under construction there, on land that was open pasture in 2021.",
+  "ruled_out": "The other patches are small works, an access road and support areas next to the main complex.",
+  "sources": [
+   "https://correiodoestado.com.br/mix/?p=12658",
+   "https://sucuriu.arauco.com/wp-content/uploads/2025/06/Arauco-inicia-terraplanagem-do-Projeto-Sucuriu.pdf",
+   "https://www.gazetadopovo.com.br/brasil/megainvestimento-fabrica-de-celulose-mato-grosso-sul-arauco/"
+  ],
+  "knew_it_already": false,
+  "promised_date": "operation from 2028 (later reporting)",
+  "land_size": null
+ },
+ "upm": {
+  "lat": -32.86007,
+  "lon": -56.5425,
+  "confidence": "high",
+  "patch": 1,
+  "view": "cache/views/upm_news",
+  "place_words": [
+   "Paso de los Toros",
+   "Centenario",
+   "Rio Negro"
+  ],
+  "why": "A very large industrial mill with log yard and river intake appeared on empty grassland southwest of Centenario between 2018 and 2026. News puts the mill a few km from Paso de los Toros on the Rio Negro, which matches.",
+  "ruled_out": "Patches 2-5 are small roadside yards and works.",
+  "sources": [
+   "https://upmpulp.com/pulp-production/paso-de-los-toros",
+   "https://en.mercopress.com/2019/07/23/finland-s-upm-will-construct-a-second-2.1-million-ton-pulp-mill-in-uruguay"
+  ],
+  "knew_it_already": true,
+  "promised_date": null,
+  "land_size": null
+ },
+ "nucor": {
+  "lat": 38.00448,
+  "lon": -86.13772,
+  "confidence": "high",
+  "patch": 1,
+  "view": "cache/views/nucor_news",
+  "place_words": [
+   "Buttermilk Falls Industrial Park",
+   "Ohio River",
+   "Brandenburg",
+   "Meade County"
+  ],
+  "why": "News puts the mill in the Buttermilk Falls Industrial Park on the Ohio River at Brandenburg. Patch 1 is farmland in 2018 and a very large mill with rail loop and river dock in 2026, beside Buttermilk Falls Road.",
+  "ruled_out": "Patches 2 to 5 are small earthworks and buildings in and around the town.",
+  "sources": [
+   "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/03272019_Nucor_Corp",
+   "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20201023_nucor"
+  ],
+  "knew_it_already": true,
+  "promised_date": null,
+  "land_size": "900 acres"
+ },
+ "gotion": {
+  "lat": 34.30039,
+  "lon": -6.35335,
+  "confidence": "high",
+  "patch": 1,
+  "view": "cache/views/gotion_news",
+  "place_words": [
+   "Atlantic Free Zone",
+   "Kenitra"
+  ],
+  "why": "News puts a 156 ha Gotion site in the Atlantic Free Zone at Kenitra, with construction from September 2025. Patch 1 is a new 140 ha rectangular graded plot with large factory halls on former scrub right beside the zone.",
+  "ruled_out": "Patches 3 and 4 are infill of existing factories and 2 and 5 are small fields far from the size stated.",
+  "sources": [
+   "https://telquel.ma/2026/09/11/gotions-kenitra-plant-moroccos-first-battery-gigafactory-nears-launch_2006072",
+   "https://www.moroccoworldnews.com/2026/10/341754/gotion-to-launch-moroccos-first-battery-gigafactory-in-kenitra-the-week-of-october-20/",
+   "https://ledesk.ma/2024/06/06/gotion-high-tech-tout-savoir-sur-la-1ere-gigafactory-dafrique-operationnelle-en-2026/"
+  ],
+  "knew_it_already": false,
+  "promised_date": "production from Q3 2026 (first cell line expected October 2026)",
+  "land_size": "156 ha (about 100 ha initial, up to 600 ha, per another report)"
+ },
+ "kore": {
+  "lat": 33.37452,
+  "lon": -112.61625,
+  "confidence": "high",
+  "patch": 1,
+  "view": "cache/views/kore_news2",
+  "place_words": [
+   "State Route 85",
+   "Baseline Road",
+   "Buckeye",
+   "Maricopa County"
+  ],
+  "why": "News puts the 214-acre site at the southeast corner of State Route 85 and Baseline Road. Patch 1 sits exactly there: farm fields in 2021, now a large graded parcel of about that size with no building, matching a cancelled plant.",
+  "ruled_out": "Patch 2 is on the northwest corner, patch 4 is a housing development, and patches 3 and 5 do not touch the named corner.",
+  "sources": [
+   "https://azbigmedia.com/real-estate/big-deals/kore-power-buys-214-acres-in-buckeye-for-28-9-million",
+   "https://www.connectcre.com/stories/onetime-buckeye-battery-manufacturing-site-sells-for-32-5m/",
+   "https://electrek.co/2025/02/04/kore-power-kills-1-billion-arizona-ev-battery-factory-plans/"
+  ],
+  "knew_it_already": false,
+  "promised_date": "Q2 2023",
+  "land_size": "214 acres"
+ },
+ "umicore": {
+  "lat": 44.20526,
+  "lon": -76.73554,
+  "confidence": "high",
+  "patch": 1,
+  "view": "cache/views/umicore_news",
+  "place_words": [
+   "Loyalist Township",
+   "Bath",
+   "west of Kingston",
+   "eastern Ontario"
+  ],
+  "why": "A large new gravel pad with internal roads and no buildings appeared on farmland just northeast of Bath between 2021 and 2026. This fits a plant in Loyalist Township on about 350 acres where construction started in late 2023 and was paused in 2024.",
+  "ruled_out": "Patch 2 is a small yard beside an existing power station, patch 4 a quarry extension, and patches 3 and 5 are fields across the water.",
+  "sources": [
+   "https://globalnews.ca/news/10647319/ontario-battery-plant-suspend-construction",
+   "https://amp.cbc.ca/lite/story/1.7276431",
+   "https://www.umicore.com/en/newsroom/news/umicore-shares-details-on-cost-saving-measures-and-pauses-construction-of-its-battery-materials-plant-in-canada/"
+  ],
+  "knew_it_already": false,
+  "promised_date": null,
+  "land_size": "about 350 acres (141 ha)"
+ },
+ "google": {
+  "lat": -33.524,
+  "lon": -70.726,
+  "confidence": "medium",
+  "patch": null,
+  "view": "cache/views/google_news",
+  "place_words": [
+   "Avenida Lo Espejo",
+   "Camino a Lonquen",
+   "Cerrillos",
+   "San Bernardo"
+  ],
+  "why": "News gives a 23 ha plot at Avenida Lo Espejo and Camino Lonquen, and the position is where the looked-up segments of those two roads meet. News also says the original project was dropped in 2024, so no new data centre is expected there; which corner holds the plot is not known.",
+  "ruled_out": "Patches 1 to 5 are warehouses, a car storage yard and housing away from that intersection.",
+  "sources": [
+   "https://www.df.cl/empresas/construccion/servicio-de-evaluacion-ambiental-da-espaldarazo-a-data-center-de-google",
+   "https://www.cnnchile.com/negocios/google-se-rinde-con-proyecto-original-de-data-center-en-cerrillos-y-anuncia-futuro-rediseno-de-la-iniciativa/"
+  ],
+  "knew_it_already": true,
+  "promised_date": null,
+  "land_size": "23 ha"
+ },
+ "rocktech": {
+  "lat": 51.922519,
+  "lon": 14.6983695,
+  "confidence": "low",
+  "patch": null,
+  "view": "cache/views/rocktech_news2",
+  "place_words": [
+   "Industriegebiet Guben Süd",
+   "Forster Straße 85",
+   "Guben",
+   "Brandenburg"
+  ],
+  "why": "News names two plots of about 12 ha in the Guben Süd industrial estate at Forster Straße 85, so the position is the lookup of Forster Straße inside that estate. No converter is visible in the 2026 photo, only empty plots in the south of the estate, which matches news that financing is still missing.",
+  "ruled_out": "The two numbered patches in the 12 km view are an open-cast pit and a solar field extension, both kilometres from the estate, and the 3 km view found no new patch.",
+  "sources": [
+   "https://www.electrive.net/2021/10/11/rock-tech-baut-lithiumhydroxid-werk-in-brandenburg/",
+   "https://www.guben.de/images/downloads/aktuell/pressemeldungen/2021/211011_RockTech_Internet.pdf",
+   "https://www.electrive.com/2026/06/25/rock-tech-struggles-with-financing-for-lithium-converter-in-guben/",
+   "https://www.uvp-verbund.de/documents-ige-ng/igc_bb/A2539104-73AF-4CC6-8CBA-294A1EB9539D/Bekanntmachung_2023.pdf"
+  ],
+  "knew_it_already": false,
+  "promised_date": "operations in 2024 at first, later start mid-2025 and product from 2026 (stalled on financing)",
+  "land_size": "about 12 ha"
+ }
+}
