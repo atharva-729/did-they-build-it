@@ -1,0 +1,23 @@
+# id, claim (only what the announcement says), town query, blind guess lat, lon (model memory, written BEFORE any lookup)
+C=[
+('micron_in','Micron to build a chip packaging plant in Sanand, Gujarat (2023)','Sanand, Gujarat',23.03,72.27),
+('tata_dhol','Tata Electronics to build a chip fab in Dholera, Gujarat (2024)','Dholera, Gujarat',22.30,72.20),
+('tata_assam','Tata Electronics to build a chip packaging plant in Jagiroad, Assam (2024)','Jagiroad, Assam',26.13,92.21),
+('ola','Ola Electric to build a scooter factory in Pochampalli, Krishnagiri, Tamil Nadu (2020)','Pochampalli, Krishnagiri, Tamil Nadu',12.36,78.33),
+('fox_blr','Foxconn to build a phone factory in Devanahalli, near Bengaluru (2023)','Devanahalli, Karnataka',13.30,77.63),
+('vin_in','VinFast to build an EV factory in Thoothukudi, Tamil Nadu (2024)','Thoothukudi, Tamil Nadu',8.77,78.08),
+('ford','Ford to build BlueOval City in Stanton, Tennessee (2021)','Stanton, Tennessee',35.43,-89.42),
+('hyundai','Hyundai to build an EV plant in Ellabell, Bryan County, Georgia (2022)','Ellabell, Georgia',32.16,-81.45),
+('rivian','Rivian to build an EV plant near Social Circle, Georgia (2021)','Social Circle, Georgia',33.61,-83.66),
+('micron_ny','Micron to build a chip megafab in Clay, New York (2022)','Clay, New York',43.19,-76.16),
+('samsung','Samsung to build a chip fab in Taylor, Texas (2021)','Taylor, Texas',30.54,-97.46),
+('northvolt','Northvolt to build a battery plant in Heide, Germany (2022)','Heide, Schleswig-Holstein',54.17,9.05),
+('catl','CATL to build a battery plant in Debrecen, Hungary (2022)','Debrecen, Hungary',47.45,21.62),
+('byd','BYD to build an EV factory in Szeged, Hungary (2023)','Szeged, Hungary',46.29,20.08),
+('panasonic','Panasonic to build a battery plant in De Soto, Kansas (2022)','De Soto, Kansas',38.94,-94.98),
+('vin_us','VinFast to build an EV plant in Moncure, North Carolina (2022)','Moncure, North Carolina',35.60,-79.05),
+('jasm','TSMC to build a chip fab in Kikuyo, Kumamoto, Japan (2021)','Kikuyo, Kumamoto',32.885,130.84),
+('rapidus','Rapidus to build a chip fab in Chitose, Hokkaido, Japan (2023)','Chitose, Hokkaido',42.80,141.68),
+('intel_de','Intel to build a chip fab in Magdeburg, Germany (2022)','Magdeburg, Germany',52.08,11.53),
+('toyota','Toyota to build a battery plant in Liberty, North Carolina (2021)','Liberty, North Carolina',35.86,-79.57),
+]

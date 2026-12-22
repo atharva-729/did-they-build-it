@@ -1,0 +1,117 @@
+{
+"micron_in": [
+23.0066,
+72.2759,
+"medium",
+"construction site in the industrial estate"
+],
+"tata_dhol": null,
+"tata_assam": [
+26.1232,
+92.224,
+"medium",
+"cleared ground at the old mill"
+],
+"ola": [
+12.3106,
+78.4155,
+"low",
+"new white roofs at the edge of view"
+],
+"fox_blr": [
+13.3036,
+77.6162,
+"high",
+"new campus"
+],
+"vin_in": [
+8.8171,
+78.0673,
+"low",
+"some construction, not convincing"
+],
+"ford": [
+35.4255,
+-89.4222,
+"high",
+"new campus"
+],
+"hyundai": [
+32.16,
+-81.45,
+"high",
+"new campus"
+],
+"rivian": [
+33.6145,
+-83.6632,
+"high",
+"cleared ground, no factory"
+],
+"micron_ny": [
+43.1927,
+-76.1501,
+"low",
+"fields, nothing built"
+],
+"samsung": [
+30.5382,
+-97.4527,
+"high",
+"new campus"
+],
+"northvolt": [
+54.1961,
+9.0546,
+"high",
+"prepared ground, no factory"
+],
+"catl": [
+47.4662,
+21.6208,
+"high",
+"new campus"
+],
+"byd": [
+46.2909,
+20.1086,
+"high",
+"new campus"
+],
+"panasonic": [
+38.9378,
+-94.9996,
+"high",
+"new factory"
+],
+"vin_us": [
+35.6117,
+-79.008,
+"medium",
+"cleared pads, no factory"
+],
+"jasm": [
+32.8864,
+130.8421,
+"medium",
+"new white roofs"
+],
+"rapidus": [
+42.7871,
+141.7082,
+"high",
+"new building"
+],
+"intel_de": [
+52.0593,
+11.5168,
+"medium",
+"bare ground, no factory"
+],
+"toyota": [
+35.8932,
+-79.631,
+"high",
+"new campus"
+]
+}

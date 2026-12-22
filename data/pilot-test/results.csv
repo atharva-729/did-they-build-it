@@ -1,0 +1,21 @@
+id,project,result,checked_against
+micron_in,"Micron, Sanand",likely,"right estate, no company label on the map"
+tata_dhol,"Tata, Dholera",missed,"site was outside the view"
+tata_assam,"Tata, Jagiroad",found,"news: old Nagaon Paper Mill site"
+ola,"Ola, Pochampalli",close,"OpenStreetMap label about 1 km away"
+fox_blr,"Foxconn, Devanahalli",found,OpenStreetMap
+vin_in,"VinFast, Thoothukudi",missed,"OpenStreetMap label about 4 km away"
+ford,"Ford, Tennessee",found,OpenStreetMap
+hyundai,"Hyundai, Georgia",found,Wikipedia coordinates
+rivian,"Rivian, Georgia",found,OpenStreetMap
+micron_ny,"Micron, New York",found,OpenStreetMap
+samsung,"Samsung, Texas",found,OpenStreetMap
+northvolt,"Northvolt, Germany",found,OpenStreetMap
+catl,"CATL, Hungary",found,OpenStreetMap
+byd,"BYD, Hungary",found,OpenStreetMap
+panasonic,"Panasonic, Kansas",found,OpenStreetMap
+vin_us,"VinFast, North Carolina",likely,"cleared land in the right place, no label"
+jasm,"TSMC, Kumamoto",found,OpenStreetMap
+rapidus,"Rapidus, Hokkaido",found,OpenStreetMap
+intel_de,"Intel, Magdeburg",likely,"right area, never built, no label"
+toyota,"Toyota, North Carolina",found,OpenStreetMap

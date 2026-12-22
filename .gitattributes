@@ -1,0 +1,2 @@
+# Keep bytes exact: the locked test files are checked by hash
+data/** -text
